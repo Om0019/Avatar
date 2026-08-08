@@ -1,0 +1,485 @@
+{
+  "title": "Bingecat Shelves",
+  "widgets": [
+    {
+      "title": "New Releases",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "New Releases",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89222",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Latest Series For You",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Latest Series For You",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89223",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Because You Watched... (Movies)",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Because You Watched... (Movies)",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89220",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Because You Watched... (Series)",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Because You Watched... (Series)",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89221",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "List For You (Movies)",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "List For You (Movies)",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_random_public_movie",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "List For You (Series)",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "List For You (Series)",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_random_public_series",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Hand-Picked For You",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Hand-Picked For You",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89218",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "You Might Also Like",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "You Might Also Like",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89219",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Best Rated",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Best Rated",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89387",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Laughter & Smiles",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Laughter & Smiles",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89392",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Real-Life Stories",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Real-Life Stories",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89395",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Fun For Everyone",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Fun For Everyone",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89399",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Trending Scares",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Trending Scares",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89406",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Most Popular",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Most Popular",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89408",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Emotional Journeys",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Emotional Journeys",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89413",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Science Fiction",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Science Fiction",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "movie",
+                  "catalogID": "aicat_list_89414",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Laugh Out Loud",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Laugh Out Loud",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89418",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Last Aired",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Last Aired",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89419",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "For The Family",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "For The Family",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89420",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Docu Series",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Docu Series",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89421",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Emotional Rollercoasters",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Emotional Rollercoasters",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89422",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Beyond Reality",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Beyond Reality",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89423",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Most Watched",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Most Watched",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89424",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Top Picks",
+      "dataSource": {
+        "payload": {
+          "items": [
+            {
+              "title": "Top Picks",
+              "manifestUrl": "https://bingecat.com/stremio/56b7fb65-7b1e-4268-a83c-9e48e358d874/manifest.json",
+              "catalogSources": [
+                {
+                  "type": "series",
+                  "catalogID": "aicat_list_89425",
+                  "addonID": "com.aicat.56b7fb65-7b1e-4268-a83c-9e48e358d874"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
